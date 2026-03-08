@@ -1,2 +1,2 @@
 # UTS-Laporan-SI
-Progress laporan skripsi mata kuliah sistem informasi
+laporan skripsi RadenStay mata kuliah sistem informasi
